@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Code Examples - My Blog{% endblock %}
+
+{% block content %}
+<h1>Code Examples</h1>
+
+<p>Here are some code examples in different programming languages with syntax highlighting.</p>
+
+<h2>Python 3</h2>
+<p>A simple function to calculate fibonacci numbers:</p>
+<pre><code class="language-python">def fibonacci(n):
+    """Calculate the nth Fibonacci number."""
+    if n <= 1:
+        return n
+
+    a, b = 0, 1
+    for _ in range(2, n + 1):
+        a, b = b, a + b
+    return b
+
+# Example usage
+for i in range(10):
+    print(f"fibonacci({i}) = {fibonacci(i)}")
+</code></pre>
+
+<h2>Bash</h2>
+<p>A script to backup files with timestamps:</p>
+<pre><code class="language-bash">#!/bin/bash
+
+# Backup script with timestamp
+BACKUP_DIR="/backup"
+TIMESTAMP=$(date +"%Y%m%d_%H%M%S")
+SOURCE_DIR="/home/user/documents"
+
+# Create backup directory if it doesn't exist
+mkdir -p "$BACKUP_DIR"
+
+# Create the backup
+tar -czf "$BACKUP_DIR/backup_$TIMESTAMP.tar.gz" "$SOURCE_DIR"
+
+# Check if backup was successful
+if [ $? -eq 0 ]; then
+    echo "Backup completed successfully: backup_$TIMESTAMP.tar.gz"
+else
+    echo "Backup failed!"
+    exit 1
+fi
+</code></pre>
+
+<h2>C/C++</h2>
+<p>A simple linked list implementation in C:</p>
+<pre><code class="language-cpp">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+// Define the node structure
+typedef struct Node {
+    int data;
+    struct Node* next;
+} Node;
+
+// Create a new node
+Node* createNode(int data) {
+    Node* newNode = (Node*)malloc(sizeof(Node));
+    if (newNode == NULL) {
+        fprintf(stderr, "Memory allocation failed\n");
+        exit(1);
+    }
+    newNode->data = data;
+    newNode->next = NULL;
+    return newNode;
+}
+
+// Insert at the beginning
+void insertAtBeginning(Node** head, int data) {
+    Node* newNode = createNode(data);
+    newNode->next = *head;
+    *head = newNode;
+}
+
+// Print the list
+void printList(Node* head) {
+    Node* current = head;
+    while (current != NULL) {
+        printf("%d -> ", current->data);
+        current = current->next;
+    }
+    printf("NULL\n");
+}
+
+int main() {
+    Node* head = NULL;
+
+    insertAtBeginning(&head, 3);
+    insertAtBeginning(&head, 2);
+    insertAtBeginning(&head, 1);
+
+    printList(head);
+
+    return 0;
+}
+</code></pre>
+
+<h2>Inline Code</h2>
+<p>You can also use inline code like <code>printf("Hello, World!")</code> or <code>import numpy as np</code> within your text.</p>
+{% endblock %}

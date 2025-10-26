@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Anonymous Pro', monospace;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+nav {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #000000;
+}
+
+nav a {
+    margin-right: 1rem;
+}
+
+pre {
+    background-color: #e8e8e8;
+    padding: 1rem;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+code {
+    font-family: 'Anonymous Pro', monospace;
+    background-color: #e8e8e8;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* Line numbers styling */
+.hljs-ln-numbers {
+    text-align: right;
+    color: #666;
+    padding-right: 2ch !important;
+    user-select: none;
+}
+
+.hljs-ln-code {
+    padding-left: 0 !important;
+}
+
+/* Syntax highlighting colors - 16 ANSI terminal colors */
+.hljs {
+    color: #000000;
+    background: transparent;
+}
+
+/* Comments - Bright Black/Grey */
+.hljs-comment,
+.hljs-quote {
+    color: #808080;
+    font-style: italic;
+}
+
+/* Keywords - Blue */
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal {
+    color: #0000AA;
+    font-weight: bold;
+}
+
+/* Strings - Green */
+.hljs-string,
+.hljs-doctag {
+    color: #00AA00;
+}
+
+/* Numbers - Cyan */
+.hljs-number {
+    color: #00AAAA;
+}
+
+/* Function names - Yellow */
+.hljs-title,
+.hljs-section,
+.hljs-selector-id,
+.hljs-function .hljs-title {
+    color: #AA5500;
+    font-weight: bold;
+}
+
+/* Types and Classes - Magenta */
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-built_in,
+.hljs-builtin-name {
+    color: #AA00AA;
+    font-weight: bold;
+}
+
+/* Variables - Default black */
+.hljs-variable,
+.hljs-template-variable {
+    color: #000000;
+}
+
+/* Attributes - Cyan */
+.hljs-attribute,
+.hljs-tag .hljs-attr {
+    color: #00AAAA;
+}
+
+/* Tags - Blue */
+.hljs-tag,
+.hljs-name {
+    color: #0000AA;
+}
+
+/* Meta/Preprocessor - Cyan */
+.hljs-meta,
+.hljs-meta .hljs-keyword {
+    color: #00AAAA;
+}
+
+/* Regex - Yellow */
+.hljs-regexp,
+.hljs-link {
+    color: #AA5500;
+}
+
+/* Symbols - Magenta */
+.hljs-symbol,
+.hljs-bullet {
+    color: #AA00AA;
+}
+
+/* Subst - default */
+.hljs-subst {
+    color: #000000;
+}
+
+/* Deletion - Red background */
+.hljs-deletion {
+    background: #ffdddd;
+    color: #AA0000;
+}
+
+/* Addition - Green background */
+.hljs-addition {
+    background: #ddffdd;
+    color: #00AA00;
+}
+
+.hljs-emphasis {
+    font-style: italic;
+}
+
+.hljs-strong {
+    font-weight: bold;
+}
